@@ -374,22 +374,8 @@ section.raive h1 {
   margin-bottom: 0.5rem;
 }
 
-.raive-button {
-  display: inline-block;
-  margin-top: 0.5rem;
-  padding: 12px 25px;
-  border-radius: 6px;
-  background-color: #dd3322;
-  color: white;
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 1.1rem;
-  font-weight: bold;
-  text-decoration: none;
-  transition: background-color 0.3s ease;
-}
-
-.raive-button:hover {
-  background-color: #b0281a;
+.raive-link-row {
+  margin-top: 1rem;
 }
 
 section.raive,
