@@ -352,7 +352,18 @@ section.intro p:first-child {
   color: #fff;
 }
 
+section.raive figure {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem 0 0;
+}
+
 section.raive img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  object-fit: cover;
+  object-position: 50% 30%;
   border-radius: 6px;
   box-shadow:
     0 10px 15px -3px rgb(0 0 0 / 0.1),
@@ -363,6 +374,25 @@ section.raive h1 {
   margin-bottom: 0.5rem;
 }
 
+.raive-button {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 12px 25px;
+  border-radius: 6px;
+  background-color: #dd3322;
+  color: white;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.raive-button:hover {
+  background-color: #b0281a;
+}
+
+section.raive,
 section.collaborations,
 section.tools {
   padding-top: 50px;
